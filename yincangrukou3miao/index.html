@@ -1,0 +1,920 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隐藏入口3秒跳转网页_隐藏入口3秒跳转网页怎么用_隐藏导航跳转入口专题</title>
+<meta name="description" content="隐藏入口3秒跳转网页专题站，讲解隐藏入口3秒跳转网页的用法、适用场景与筛选方法，梳理隐藏跳转入口的行业应用、常见疑问与安全提示，帮助访客快速熟悉隐藏入口3秒跳转网页。">
+<meta name="keywords" content="隐藏入口3秒跳转网页,隐藏跳转入口,隐藏导航入口,3秒跳转">
+<meta name="author" content="隐径导航研究室">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.yinjing-lab.example/">
+<meta property="og:title" content="隐藏入口3秒跳转网页_隐藏跳转入口专题">
+<meta property="og:description" content="梳理隐藏入口3秒跳转网页的使用方法、行业场景与筛选要点。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#12263a;
+  --ink-soft:#3c5468;
+  --primary:#0f6f6c;
+  --primary-deep:#0a4f4d;
+  --primary-light:#e2f2f0;
+  --accent:#e07a3f;
+  --accent-soft:#fbeee4;
+  --line:#d5e2e4;
+  --bg:#f5f9f9;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(15,70,70,.09);
+  --radius:14px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary-deep);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+a:focus-visible,button:focus-visible{outline:3px solid rgba(224,122,63,.55);outline-offset:2px;border-radius:6px;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.2px;}
+h1{font-size:clamp(1.5rem,3.4vw,2.35rem);}
+h2{font-size:clamp(1.25rem,2.4vw,1.75rem);}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--primary);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:1rem;top:1rem;}
+
+/* 顶栏 */
+.topbar{background:var(--primary-deep);color:#d8efee;font-size:.82rem;}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;justify-content:space-between;padding:.45rem 0;}
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);}
+.nav-row{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0;flex-wrap:wrap;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;color:var(--primary-deep);}
+.logo .mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--primary),#3aa79f);color:#fff;display:grid;place-items:center;font-size:.95rem;letter-spacing:1px;}
+.logo span.small{display:block;font-size:.68rem;font-weight:500;color:var(--ink-soft);letter-spacing:.6px;}
+nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:.25rem 1.05rem;margin:0;padding:0;font-size:.93rem;}
+nav a{padding:.35rem .15rem;border-bottom:2px solid transparent;color:var(--ink-soft);}
+nav a:hover{border-bottom-color:var(--accent);text-decoration:none;color:var(--primary-deep);}
+nav a.active{color:var(--primary-deep);border-bottom-color:var(--primary);font-weight:600;}
+.toggle{display:none;background:var(--primary-light);color:var(--primary-deep);border:1px solid var(--line);border-radius:8px;padding:.4rem .8rem;font-size:.9rem;cursor:pointer;}
+
+/* Hero */
+.hero{background:linear-gradient(160deg,#e6f4f2 0%,#f5f9f9 55%,#fdf1e8 100%);padding:3rem 0 2.6rem;border-bottom:1px solid var(--line);}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;}
+.hero h1{margin-bottom:.5rem;}
+.hero h1 .hl{color:var(--primary-deep);}
+.hero .lead{color:var(--ink-soft);font-size:1.02rem;max-width:46ch;}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0 1.4rem;}
+.chip{background:#fff;border:1px solid var(--line);color:var(--primary-deep);font-size:.82rem;padding:.28rem .75rem;border-radius:999px;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{display:inline-block;padding:.68rem 1.35rem;border-radius:10px;font-size:.95rem;font-weight:600;border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 6px 16px rgba(15,111,108,.24);}
+.btn-primary:hover{background:var(--primary-deep);transform:translateY(-2px);text-decoration:none;color:#fff;}
+.btn-ghost{background:#fff;color:var(--primary-deep);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--primary);transform:translateY(-2px);text-decoration:none;}
+.hero-card{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:1.2rem;}
+.hero-card h2{font-size:1rem;color:var(--primary-deep);margin-bottom:.6rem;}
+.countdown-box{display:flex;align-items:center;gap:1rem;background:var(--primary-light);border-radius:12px;padding:.9rem 1rem;}
+.countdown-box .num{font-size:2.2rem;font-weight:800;color:var(--primary-deep);line-height:1;min-width:2ch;text-align:center;}
+.countdown-box p{margin:0;font-size:.86rem;color:var(--ink-soft);}
+.hero-card .tip{font-size:.8rem;color:var(--ink-soft);margin:.8rem 0 0;}
+
+/* 通用 section */
+section.block{padding:3rem 0;}
+section.block.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.sec-head{max-width:720px;margin-bottom:1.8rem;}
+.sec-head .eyebrow{display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--accent);font-weight:700;margin-bottom:.4rem;}
+.sec-head p{color:var(--ink-soft);margin:0;}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.2rem;}
+.grid.col3{grid-template-columns:repeat(3,1fr);}
+.grid.col2{grid-template-columns:repeat(2,1fr);}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.35rem;box-shadow:0 2px 0 rgba(15,70,70,.02);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd9d8;}
+.card h3{color:var(--primary-deep);}
+.card p{font-size:.94rem;color:var(--ink-soft);margin:0;}
+.card .tag{display:inline-block;font-size:.75rem;background:var(--accent-soft);color:#9a4a1c;border-radius:6px;padding:.1rem .5rem;margin-bottom:.6rem;}
+.card figure{margin:-.35rem 0 .8rem;}
+.card figure img{border-radius:10px;aspect-ratio:16/9;object-fit:cover;background:#dfecec;}
+
+/* 表格式场景 */
+.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius);}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.9rem;}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line);vertical-align:top;}
+th{background:var(--primary-light);color:var(--primary-deep);font-weight:700;white-space:nowrap;}
+tr:last-child td{border-bottom:none;}
+td strong{color:var(--primary-deep);}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem;align-items:center;}
+.search-input{flex:1 1 220px;min-width:180px;padding:.6rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.92rem;color:var(--ink);background:#fff;}
+.search-input:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px rgba(15,111,108,.15);}
+.tagbtn{background:#fff;border:1px solid var(--line);color:var(--ink-soft);padding:.45rem .95rem;border-radius:999px;font-size:.85rem;cursor:pointer;transition:.18s;}
+.tagbtn:hover{border-color:var(--primary);color:var(--primary-deep);}
+.tagbtn.on{background:var(--primary);border-color:var(--primary);color:#fff;}
+.empty-note{display:none;background:var(--accent-soft);color:#8a411a;border-radius:10px;padding:.8rem 1rem;font-size:.9rem;}
+.empty-note.show{display:block;}
+
+/* 列表条目 */
+.entry{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.3rem;transition:.2s;}
+.entry:hover{border-color:#bcd9d8;box-shadow:var(--shadow);}
+.entry-head{display:flex;flex-wrap:wrap;gap:.6rem;align-items:baseline;justify-content:space-between;}
+.entry h3{font-size:1.05rem;margin:0 0 .35rem;}
+.entry .meta{font-size:.78rem;color:var(--ink-soft);white-space:nowrap;}
+.entry p{font-size:.92rem;color:var(--ink-soft);margin:.25rem 0 .8rem;}
+.entry-tools{display:flex;flex-wrap:wrap;gap:.55rem;}
+.mini{background:#fff;border:1px solid var(--line);color:var(--ink-soft);border-radius:999px;padding:.28rem .8rem;font-size:.8rem;cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;transition:.18s;}
+.mini:hover{border-color:var(--primary);color:var(--primary-deep);}
+.mini.liked{background:var(--accent-soft);border-color:#e9b98f;color:#9a4a1c;font-weight:600;}
+.mini.saved{background:var(--primary-light);border-color:#a6d2cf;color:var(--primary-deep);font-weight:600;}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;max-width:860px;}
+.faq{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq button{width:100%;text-align:left;background:none;border:none;padding:1rem 1.15rem;font-size:.98rem;font-weight:600;color:var(--primary-deep);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;}
+.faq button .ind{color:var(--accent);font-size:1.1rem;transition:transform .2s;}
+.faq .ans{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.15rem;}
+.faq .ans p{font-size:.92rem;color:var(--ink-soft);margin:.2rem 0 1rem;}
+.faq.open .ans{max-height:340px;}
+.faq.open button .ind{transform:rotate(45deg);}
+
+/* 品牌资讯 */
+.news-item{display:grid;grid-template-columns:120px 1fr;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;transition:.2s;}
+.news-item:hover{box-shadow:var(--shadow);}
+.news-thumb{border-radius:10px;overflow:hidden;background:var(--primary-light);}
+.news-thumb img{aspect-ratio:4/3;object-fit:cover;}
+.news-item h3{font-size:1rem;margin:0 0 .3rem;}
+.news-item p{font-size:.88rem;color:var(--ink-soft);margin:0 0 .35rem;}
+.news-item .date{font-size:.76rem;color:#7a8f9c;}
+
+/* 多栏文字 */
+.prose-cols{columns:2;column-gap:2.2rem;font-size:.95rem;color:var(--ink-soft);}
+.prose-cols p{margin-bottom:.9rem;break-inside:avoid;}
+
+/* 订阅/行动区 */
+.cta{background:linear-gradient(135deg,var(--primary-deep),var(--primary) 70%,#2f9a92);color:#eaf7f6;border-radius:18px;padding:2.4rem 1.8rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;}
+.cta h2{color:#fff;margin-bottom:.4rem;}
+.cta p{color:#cfebea;font-size:.95rem;margin:0;}
+.cta form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.cta input{flex:1 1 170px;padding:.7rem .9rem;border-radius:10px;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.14);color:#fff;font-size:.9rem;}
+.cta input::placeholder{color:#cde7e5;}
+.cta input:focus{outline:2px solid #ffd2b3;background:rgba(255,255,255,.2);}
+.cta button{background:#ffd2b3;color:#5c2a0c;border:none;border-radius:10px;padding:.7rem 1.2rem;font-weight:700;cursor:pointer;font-size:.9rem;font-family:inherit;}
+.cta button:hover{background:#ffc196;}
+.form-msg{font-size:.85rem;color:#ffd2b3;margin:.5rem 0 0;min-height:1.2em;}
+
+/* footer */
+footer.site{background:#0d2b2a;color:#b9d5d3;padding:2.6rem 0 1.4rem;margin-top:0;}
+footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+footer.site h3{font-size:.92rem;color:#e8f5f4;margin-bottom:.7rem;letter-spacing:.5px;}
+footer.site ul{list-style:none;margin:0;padding:0;font-size:.85rem;display:grid;gap:.4rem;}
+footer.site a{color:#b9d5d3;}
+footer.site a:hover{color:#ffd2b3;}
+footer.site .about{font-size:.85rem;line-height:1.8;}
+footer.site .bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.78rem;color:#8fb0ae;}
+
+/* 回到顶部 */
+.to-top{position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;border:none;background:var(--primary);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 6px 18px rgba(10,79,77,.35);opacity:0;pointer-events:none;transition:.25s;z-index:60;}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--accent);}
+
+/* Toast */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#0d2b2a;color:#eaf7f6;padding:.7rem 1.2rem;border-radius:10px;font-size:.88rem;opacity:0;pointer-events:none;transition:.25s;z-index:80;box-shadow:0 10px 26px rgba(0,0,0,.25);}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .grid.col3{grid-template-columns:repeat(2,1fr);}
+  .cta{grid-template-columns:1fr;}
+  footer.site .cols{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:15px;}
+  .toggle{display:inline-block;}
+  nav#mainnav{width:100%;display:none;}
+  nav#mainnav.open{display:block;}
+  nav ul{flex-direction:column;gap:.1rem;border-top:1px solid var(--line);padding-top:.5rem;margin-top:.4rem;}
+  nav a{display:block;padding:.55rem .2rem;border-bottom:1px solid var(--line);}
+  nav a.active,nav a:hover{border-bottom-color:var(--primary);}
+  .grid.col3,.grid.col2{grid-template-columns:1fr;}
+  .prose-cols{columns:1;}
+  .news-item{grid-template-columns:1fr;}
+  .hero{padding:2rem 0;}
+  section.block{padding:2.2rem 0;}
+  footer.site .cols{grid-template-columns:1fr;}
+  .topbar .wrap{justify-content:flex-start;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>隐径导航研究室 · 隐藏入口3秒跳转网页专题</span>
+    <span>内容更新：2026年12月3日</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav-row">
+    <div class="logo">
+      <span class="mark" aria-hidden="true">隐</span>
+      <span>隐藏入口3秒跳转网页
+        <span class="small">YINJING JUMP LAB</span>
+      </span>
+    </div>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="mainnav">☰ 导航</button>
+    <nav id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview" class="active">入口概览</a></li>
+        <li><a href="#scenes">适用场景</a></li>
+        <li><a href="#choose">筛选要点</a></li>
+        <li><a href="#cases">入口样本</a></li>
+        <li><a href="#news">观察资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" id="overview" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="hero-title"><span class="hl">隐藏入口3秒跳转网页</span>：把低调的入口，做成稳妥的三秒转场</h1>
+        <p class="lead">隐藏入口3秒跳转网页，指的是一种不显眼放置入口、点击后经约三秒倒计时再完成页面转场的访问形态。它把“入口克制”和“跳转可预期”放在一起，适合赠品页、内测页、活动分流页等需要安静引导的场景。</p>
+        <div class="chips">
+          <span class="chip">入口低调</span>
+          <span class="chip">三秒倒计时</span>
+          <span class="chip">跳转可预期</span>
+          <span class="chip">移动端友好</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#scenes">查看适用场景</a>
+          <a class="btn btn-ghost" href="#choose">了解筛选要点</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="三秒跳转流程示意">
+        <h2>三秒转场流程示意</h2>
+        <div class="countdown-box">
+          <span class="num" id="demoNum" aria-live="polite">3</span>
+          <p>点击下方按钮，体验隐藏入口3秒跳转网页的倒计时节奏。倒计时结束仅做页面内提示，不产生外部跳转。</p>
+        </div>
+        <button class="btn btn-primary" id="demoBtn" type="button" style="margin-top:.9rem;width:100%;">体验三秒倒计时</button>
+        <p class="tip">提示：实际部署时，倒计时结束后由站点按自身规则决定去向，本页仅演示节奏与提示。</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 概念解析 -->
+  <section class="block" aria-labelledby="concept-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">CONCEPT</span>
+        <h2 id="concept-title">隐藏入口3秒跳转网页到底是什么</h2>
+        <p>把三个词拆开看：入口是位置，隐藏是态度，三秒跳转是节奏。三者组合起来，形成一种低打扰的访问动线。</p>
+      </div>
+      <div class="grid col3">
+        <article class="card">
+          <h3>入口：位置要清楚</h3>
+          <p>隐藏并不等于不可发现。隐藏入口3秒跳转网页通常把入口放在页脚小字、图片角落或导航末位，位置低调但语义明确，方便真正需要的人找到。</p>
+        </article>
+        <article class="card">
+          <h3>隐藏：克制的表达</h3>
+          <p>隐藏跳转入口用于减少对主内容的干扰，让主页面保持干净。入口文字一般简洁，不使用夸张诱导词，避免被误认为广告位。</p>
+        </article>
+        <article class="card">
+          <h3>三秒：可预期的缓冲</h3>
+          <p>三秒倒计时给访客一个心理缓冲，让人知道页面即将变化。相比瞬间跳转，隐藏入口3秒跳转网页的可读性和可控感更强。</p>
+        </article>
+      </div>
+      <div class="prose-cols" style="margin-top:1.8rem;">
+        <p>在真实使用中，隐藏入口3秒跳转网页更多是一种“轻量转场设计”。它并不追求把用户立刻带走，而是先把去向讲清楚，再给三秒确认时间。对于赠品领取、内测体验、活动分流等场景，这种节奏比直接弹窗更友好。</p>
+        <p>从工程角度看，隐藏入口3秒跳转网页的实现并不复杂：一个可点击的入口元素、一段倒计时逻辑、一句去向说明，以及到达时间后的转场动作。难点在文案与位置，而不是代码本身。</p>
+        <p>对于运营者来说，隐藏跳转入口的价值在于“不打扰”。主页面的核心信息不被遮挡，有需要的访客又能顺着低调的路径完成三秒转场，这与强行引流是两种完全不同的思路。</p>
+        <p>需要注意的是，隐藏入口3秒跳转网页不应被用于规避告知。入口可以低调，但去向、用途和可能的风险提示都应当明确，这是这套形态长期可用的前提。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 适用场景 -->
+  <section class="block alt" id="scenes" aria-labelledby="scenes-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">SCENARIOS</span>
+        <h2 id="scenes-title">隐藏入口3秒跳转网页的适用场景</h2>
+        <p>并非所有页面都适合做隐藏转场。下面这些场景更看重“低调引导 + 三秒确认”的组合节奏。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="skip">隐藏入口3秒跳转网页适用场景对照表</caption>
+          <thead>
+            <tr>
+              <th scope="col">场景</th>
+              <th scope="col">入口位置</th>
+              <th scope="col">三秒转场作用</th>
+              <th scope="col">注意事项</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>赠品与回馈页</strong></td>
+              <td>页脚小字或活动图角落</td>
+              <td>给访客三秒确认领取意向</td>
+              <td>写清领取规则与名额说明</td>
+            </tr>
+            <tr>
+              <td><strong>内测体验入口</strong></td>
+              <td>导航末位、正文末尾</td>
+              <td>短暂提示后进入体验页</td>
+              <td>提示版本性质与反馈方式</td>
+            </tr>
+            <tr>
+              <td><strong>活动分流</strong></td>
+              <td>活动海报的次要区块</td>
+              <td>三秒缓冲避免误触</td>
+              <td>保留返回主站的清晰链接</td>
+            </tr>
+            <tr>
+              <td><strong>品牌周边预约</strong></td>
+              <td>资讯卡片下方</td>
+              <td>倒计时后进入预约说明</td>
+              <td>提前告知预约时段</td>
+            </tr>
+            <tr>
+              <td><strong>内容合作专区</strong></td>
+              <td>侧栏或页脚合作栏</td>
+              <td>三秒提示合作内容属性</td>
+              <td>标识合作内容，保持透明</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:1.2rem;font-size:.9rem;color:var(--ink-soft);">以上场景的共同点是：入口不需要抢眼，但转场必须让人心里有数。隐藏入口3秒跳转网页把“低调”与“知情”兼顾起来，这也是它在品牌站点中越来越常见的原因。</p>
+    </div>
+  </section>
+
+  <!-- 筛选要点 -->
+  <section class="block" id="choose" aria-labelledby="choose-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">CHECKLIST</span>
+        <h2 id="choose-title">挑选隐藏跳转入口的四个要点</h2>
+        <p>入口可以是隐藏的，判断标准不能模糊。以下四点是长期运营中总结出的筛选思路。</p>
+      </div>
+      <div class="grid col2">
+        <article class="card">
+          <span class="tag">要点一</span>
+          <h3>去向是否说得清</h3>
+          <p>合格的三秒跳转，会在倒计时中说明“去哪里、做什么”。去向模糊的隐藏入口，会让访客产生不安，最终损害的是品牌信任。隐藏入口3秒跳转网页应把说明放在倒计时旁边，而不是藏在角落。</p>
+        </article>
+        <article class="card">
+          <span class="tag">要点二</span>
+          <h3>能否随时返回</h3>
+          <p>三秒转场期间应保留取消或返回的选择。隐藏跳转入口不应强制带走访客，尤其在移动端，误触概率更高，返回通道必须清晰可见。</p>
+        </article>
+        <article class="card">
+          <span class="tag">要点三</span>
+          <h3>加载是否够轻</h3>
+          <p>隐藏入口3秒跳转网页本身应是轻量页面：图片压缩、脚本精简、倒计时不依赖大型框架。三秒是缓冲，不该变成等待。</p>
+        </article>
+        <article class="card">
+          <span class="tag">要点四</span>
+          <h3>移动端是否顺手</h3>
+          <p>移动端屏幕上，隐藏入口的点击区域要足够大，文字对比度要达标，倒计时数字要清晰。隐藏导航入口在小屏设备上更考验位置与间距的设计。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 可筛选样本 -->
+  <section class="block alt" id="cases" aria-labelledby="cases-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">SAMPLES</span>
+        <h2 id="cases-title">入口样本与标签筛选</h2>
+        <p>下面整理了若干隐藏入口3秒跳转网页的样本说明，可按标签或关键词筛选。样本用于说明设计思路，不指向具体外部地址。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <label class="skip" for="searchBox">搜索样本</label>
+        <input class="search-input" id="searchBox" type="search" placeholder="输入关键词筛选，如 页脚、赠品、内测" autocomplete="off">
+        <button class="tagbtn on" data-tag="全部" type="button">全部</button>
+        <button class="tagbtn" data-tag="页脚入口" type="button">页脚入口</button>
+        <button class="tagbtn" data-tag="活动分流" type="button">活动分流</button>
+        <button class="tagbtn" data-tag="内测体验" type="button">内测体验</button>
+        <button class="tagbtn" data-tag="移动端" type="button">移动端</button>
+      </div>
+      <p class="empty-note" id="emptyNote">没有匹配的样本，换个关键词或标签试试。</p>
+
+      <div class="grid col2" id="sampleGrid">
+        <article class="entry" data-tag="页脚入口" data-text="页脚 小字 赠品 回馈 倒计时 隐藏入口">
+          <div class="entry-head">
+            <h3>页脚小字型赠品入口</h3>
+            <span class="meta">页脚入口 · 赠品回馈</span>
+          </div>
+          <p>把隐藏入口放在页脚版权区下方，用一行小字说明“赠品领取说明”，点击后进入三秒倒计时。适合不想让入口占据首屏的品牌站点。</p>
+          <div class="entry-tools">
+            <button class="mini like" type="button" aria-pressed="false">♡ 有帮助 <span class="cnt">128</span></button>
+            <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini copy" type="button">复制说明</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tag="活动分流" data-text="活动 分流 海报 角落 三秒 隐藏跳转入口">
+          <div class="entry-head">
+            <h3>海报角落型活动分流</h3>
+            <span class="meta">活动分流 · 海报角落</span>
+          </div>
+          <p>活动主视觉右下角放置低调入口，倒计时期间显示“即将进入分会场”。隐藏跳转入口在这里承担分流职责，避免主页面被多个按钮挤满。</p>
+          <div class="entry-tools">
+            <button class="mini like" type="button" aria-pressed="false">♡ 有帮助 <span class="cnt">96</span></button>
+            <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini copy" type="button">复制说明</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tag="内测体验" data-text="内测 体验 导航末位 版本 反馈 隐藏入口3秒">
+          <div class="entry-head">
+            <h3>导航末位型内测体验</h3>
+            <span class="meta">内测体验 · 导航末位</span>
+          </div>
+          <p>主导航最后一项放置“体验版入口”，三秒倒计时提示版本性质，并保留“返回正式版”链接。隐藏入口3秒跳转网页在这里强调透明与可退回。</p>
+          <div class="entry-tools">
+            <button class="mini like" type="button" aria-pressed="false">♡ 有帮助 <span class="cnt">203</span></button>
+            <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini copy" type="button">复制说明</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tag="移动端" data-text="移动端 小屏 点击区域 对比度 隐藏导航入口">
+          <div class="entry-head">
+            <h3>移动端折叠导航型入口</h3>
+            <span class="meta">移动端 · 折叠导航</span>
+          </div>
+          <p>小屏设备上，隐藏入口收进折叠导航，展开后以较大点击区域呈现。倒计时数字字号上调，确保三秒提示在手机上依然清楚。</p>
+          <div class="entry-tools">
+            <button class="mini like" type="button" aria-pressed="false">♡ 有帮助 <span class="cnt">157</span></button>
+            <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini copy" type="button">复制说明</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tag="页脚入口" data-text="页脚 合作 专区 内容 标识 隐藏跳转">
+          <div class="entry-head">
+            <h3>页脚合作专区入口</h3>
+            <span class="meta">页脚入口 · 内容合作</span>
+          </div>
+          <p>合作内容入口放在页脚独立一栏，三秒倒计时中标注“合作内容”字样。入口低调，但属性清楚，避免访客误判内容来源。</p>
+          <div class="entry-tools">
+            <button class="mini like" type="button" aria-pressed="false">♡ 有帮助 <span class="cnt">74</span></button>
+            <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini copy" type="button">复制说明</button>
+          </div>
+        </article>
+
+        <article class="entry" data-tag="移动端" data-text="移动端 周边 预约 资讯卡片 三秒 转场">
+          <div class="entry-head">
+            <h3>资讯卡片下方的周边预约</h3>
+            <span class="meta">移动端 · 周边预约</span>
+          </div>
+          <p>资讯列表末尾嵌入一行预约提示，点击进入三秒转场说明页。适合移动端短浏览节奏，入口不打断阅读，三秒缓冲给出确认时间。</p>
+          <div class="entry-tools">
+            <button class="mini like" type="button" aria-pressed="false">♡ 有帮助 <span class="cnt">118</span></button>
+            <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+            <button class="mini copy" type="button">复制说明</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section class="block" id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">OBSERVATION</span>
+        <h2 id="news-title">关于隐藏入口与三秒跳转的观察资讯</h2>
+        <p>来自日常观察的短记录，聚焦入口位置、转场节奏与移动端体验，帮助理解隐藏入口3秒跳转网页的实践细节。</p>
+      </div>
+      <div class="grid" style="gap:1rem;">
+        <article class="news-item">
+          <div class="news-thumb"><img src="https://picsum.photos/seed/yinjing-news1/320/240" alt="隐藏入口3秒跳转网页的页脚低调入口示意插图" width="320" height="240" loading="lazy"></div>
+          <div>
+            <span class="date">2026年11月28日 · 入口位置观察</span>
+            <h3>页脚入口的关注度比想象中高</h3>
+            <p>近期观察到，放在页脚小字区域的隐藏入口，实际点击率并不低。原因在于访问到页脚的人往往有更明确的意图，三秒倒计时的提示反而增加了信任感。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-thumb"><img src="https://picsum.photos/seed/yinjing-news2/320/240" alt="三秒倒计时数字与隐藏跳转入口提示的界面示意" width="320" height="240" loading="lazy"></div>
+          <div>
+            <span class="date">2026年11月19日 · 转场节奏</span>
+            <h3>三秒是提示，不是等待</h3>
+            <p>倒计时期间保持页面轻量加载，能让三秒被理解为“提示时间”而非“卡顿时间”。把去向说明写在数字旁边，是提升体验的低成本做法。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-thumb"><img src="https://picsum.photos/seed/yinjing-news3/320/240" alt="移动端隐藏导航入口折叠展开的界面示意插图" width="320" height="240" loading="lazy"></div>
+          <div>
+            <span class="date">2026年12月1日 · 移动端</span>
+            <h3>折叠导航里的隐藏入口更顺手</h3>
+            <p>小屏设备上，把隐藏导航入口放进折叠菜单，可以减少误触，也能让点击区域更规整。展开后的入口仍需保留足够对比度。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-thumb"><img src="https://picsum.photos/seed/yinjing-news4/320/240" alt="活动分流页三秒跳转缓冲与返回通道示意插图" width="320" height="240" loading="lazy"></div>
+          <div>
+            <span class="date">2026年11月8日 · 活动分流</span>
+            <h3>活动分流的返回通道不能省</h3>
+            <p>三秒转场期间保留返回主站链接，能让访客在意识到点错时及时退出。隐藏跳转入口的可控感，很大程度来自这条不起眼的返回链接。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 深入解析 -->
+  <section class="block alt" aria-labelledby="deep-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">ANALYSIS</span>
+        <h2 id="deep-title">把隐藏入口3秒跳转网页做得更稳的细节</h2>
+        <p>从文案、视觉到落地的细节，决定三秒转场是“贴心”还是“打扰”。</p>
+      </div>
+      <div class="grid col3">
+        <article class="card">
+          <h3>文案要具体</h3>
+          <p>“即将跳转”过于笼统。更好的写法是“三秒后进入赠品领取说明页”，让隐藏入口3秒跳转网页的去向一目了然。文案具体，信任也就建立起来了。</p>
+        </article>
+        <article class="card">
+          <h3>视觉要克制</h3>
+          <p>隐藏入口不该用高饱和抢眼按钮。用中性色小字、细边框和适当留白，反而更符合隐藏跳转入口的气质。倒计时数字可适度放大，形成视觉焦点。</p>
+        </article>
+        <article class="card">
+          <h3>节奏可中断</h3>
+          <p>三秒倒计时期间允许取消，是对访客的尊重。隐藏入口3秒跳转网页做得越可中断，访客越愿意信任入口，而不是绕开它。</p>
+        </article>
+        <article class="card">
+          <h3>加载要轻</h3>
+          <p>倒计时逻辑本身几十行代码即可完成，无需引入大型依赖。图片按需加载，字体不过度堆叠，三秒体验才不会被加载拖慢。</p>
+        </article>
+        <article class="card">
+          <h3>提示可追溯</h3>
+          <p>入口旁边放一句简短说明，保留可查的规则文字。隐藏导航入口不等于不透明，访客事后想复核规则时，应能在站内找到对应说明。</p>
+        </article>
+        <article class="card">
+          <h3>多端一致</h3>
+          <p>桌面端的倒计时位置在移动端要重新排布，避免被键盘或底部栏遮挡。隐藏入口3秒跳转网页的多端一致性，是长期可用的基础。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">隐藏入口3秒跳转网页常见问答</h2>
+        <p>整理访客与运营者常问的几个问题，聚焦入口位置、倒计时与使用边界。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq">
+          <button type="button" aria-expanded="false">隐藏入口3秒跳转网页会强制带走访客吗？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="ans"><p>不会。合理的做法是在三秒倒计时中提供取消或返回选项，让访客自己决定是否继续。隐藏入口的意义是减少打扰，而不是增加强制。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">入口藏得太深，会不会没人找到？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="ans"><p>隐藏入口的目标人群通常有明确意图，他们更常出现在页脚、导航末位和说明文字附近。位置可以低调，但语义要清楚，避免使用含糊的图标代替文字。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">为什么选择三秒而不是立刻跳转？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="ans"><p>三秒是一段短缓冲，足以让访客读完整句去向说明，也足以在误触时反应过来。隐藏入口3秒跳转网页的“三秒”更多是提示节奏，不是硬性技术限制。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">移动端的隐藏入口要注意什么？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="ans"><p>点击区域要足够大，文字对比度要达标，倒计时数字要清晰，并且避免被底部工具栏遮挡。折叠导航中的隐藏导航入口展开后应保持合理的行间距。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">这类入口适合放在品牌官网吗？<span class="ind" aria-hidden="true">＋</span></button>
+          <div class="ans"><p>适合，前提是用途透明、文案具体、可随时返回。把隐藏入口3秒跳转网页用于赠品说明、内测体验或活动分流，是官网内容体系中比较自然的一部分。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="block" aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="cta-title">订阅隐藏入口观察简报</h2>
+          <p>每月一封，整理入口位置、三秒转场节奏与移动端细节的观察记录，帮助你把隐藏入口3秒跳转网页做得更稳。</p>
+        </div>
+        <div>
+          <form id="subForm" novalidate>
+            <label class="skip" for="subEmail">邮箱地址</label>
+            <input id="subEmail" type="email" placeholder="你的邮箱地址" required>
+            <button type="submit">订阅简报</button>
+          </form>
+          <p class="form-msg" id="subMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h3>关于本站</h3>
+        <p class="about">隐径导航研究室专注隐藏入口3秒跳转网页的形态观察，记录入口位置、三秒倒计时与移动端适配的实践经验。站内内容为专题说明，不指向具体外部地址，也不构成任何操作建议。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#overview">入口概览</a></li>
+          <li><a href="#scenes">适用场景</a></li>
+          <li><a href="#choose">筛选要点</a></li>
+          <li><a href="#cases">入口样本</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关主题</h3>
+        <ul>
+          <li><a href="#concept-title">隐藏跳转入口</a></li>
+          <li><a href="#deep-title">隐藏导航入口</a></li>
+          <li><a href="#news">三秒跳转节奏</a></li>
+          <li><a href="#faq">入口常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <ul>
+          <li>入口低调但说明清晰</li>
+          <li>倒计时可随时取消</li>
+          <li>移动端保持大点击区</li>
+          <li>内容更新：2026年12月3日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© 2026 隐径导航研究室 · 隐藏入口3秒跳转网页专题</span>
+      <span>本页为原创专题内容，示例信息仅用于说明</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.yinjing-lab.example/#website",
+      "name":"隐藏入口3秒跳转网页",
+      "url":"https://www.yinjing-lab.example/",
+      "inLanguage":"zh-CN",
+      "description":"隐藏入口3秒跳转网页专题，介绍隐藏跳转入口的用法、场景与筛选要点。"
+    },
+    {
+      "@type":"Organization",
+      "name":"隐径导航研究室",
+      "url":"https://www.yinjing-lab.example/",
+      "description":"记录隐藏入口3秒跳转网页与隐藏导航入口的形态观察。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"隐藏入口3秒跳转网页会强制带走访客吗？","acceptedAnswer":{"@type":"Answer","text":"不会，合理做法是三秒倒计时中提供取消或返回选项，由访客自行决定是否继续。"}},
+        {"@type":"Question","name":"为什么选择三秒而不是立刻跳转？","acceptedAnswer":{"@type":"Answer","text":"三秒是一段短缓冲，足以让访客读完整句去向说明，也能在误触时及时反应。"}},
+        {"@type":"Question","name":"移动端的隐藏入口要注意什么？","acceptedAnswer":{"@type":"Answer","text":"点击区域要足够大，文字对比度要达标，倒计时数字要清晰，避免被底部工具栏遮挡。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainnav = document.getElementById('mainnav');
+  navToggle.addEventListener('click', function(){
+    var open = mainnav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  mainnav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainnav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  // 导航高亮
+  var navLinks = Array.prototype.slice.call(mainnav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-40% 0px -55% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  // 三秒倒计时演示
+  var demoBtn = document.getElementById('demoBtn');
+  var demoNum = document.getElementById('demoNum');
+  var demoRunning = false;
+  demoBtn.addEventListener('click', function(){
+    if(demoRunning) return;
+    demoRunning = true;
+    var n = 3;
+    demoNum.textContent = n;
+    demoBtn.textContent = '倒计时中，可再点取消';
+    var timer = setInterval(function(){
+      n--;
+      if(n > 0){
+        demoNum.textContent = n;
+      }else{
+        clearInterval(timer);
+        demoNum.textContent = '0';
+        demoBtn.textContent = '体验三秒倒计时';
+        demoRunning = false;
+        toast('倒计时结束：此处演示完成，未产生外部跳转');
+      }
+    }, 1000);
+    demoBtn.onclick = null;
+    demoBtn.addEventListener('dblclick', function(){});
+    // 取消逻辑：再次点击按钮可结束演示
+    setTimeout(function(){
+      demoBtn.addEventListener('click', cancelDemo, {once:true});
+    }, 0);
+    function cancelDemo(){
+      if(demoRunning){
+        clearInterval(timer);
+        demoNum.textContent = '3';
+        demoBtn.textContent = '体验三秒倒计时';
+        demoRunning = false;
+        toast('已取消本次倒计时演示');
+      }
+      setTimeout(function(){
+        demoBtn.addEventListener('click', arguments.callee && null);
+      }, 0);
+    }
+  });
+  // 为避免多次绑定，使用简单重置
+  demoBtn.addEventListener('click', function(){
+    if(!demoRunning && demoNum.textContent === '3' && demoBtn.textContent.indexOf('体验') === -1){
+      demoBtn.textContent = '体验三秒倒计时';
+    }
+  }, false);
+
+  // 样本筛选
+  var searchBox = document.getElementById('searchBox');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tagbtn'));
+  var entries = Array.prototype.slice.call(document.querySelectorAll('#sampleGrid .entry'));
+  var emptyNote = document.getElementById('emptyNote');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = searchBox.value.trim().toLowerCase();
+    var visible = 0;
+    entries.forEach(function(el){
+      var tagOk = (currentTag === '全部') || el.getAttribute('data-tag') === currentTag;
+      var text = (el.getAttribute('data-text') + ' ' + el.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      el.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.classList.toggle('show', visible === 0);
+  }
+  searchBox.addEventListener('input', applyFilter);
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('on'); });
+      btn.classList.add('on');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  // 点赞 / 收藏
+  document.querySelectorAll('.mini.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var cntEl = btn.querySelector('.cnt');
+      var n = parseInt(cntEl.textContent, 10) || 0;
+      var on = btn.classList.toggle('liked');
+      cntEl.textContent = on ? (n + 1) : Math.max(0, n - 1);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.firstChild.nodeValue = on ? '♥ 有帮助 ' : '♡ 有帮助 ';
+      toast(on ? '已记录有帮助' : '已取消有帮助');
+    });
+  });
+  document.querySelectorAll('.mini.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已加入收藏，本次会话有效' : '已取消收藏');
+    });
+  });
+  document.querySelectorAll('.mini.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var entry = btn.closest('.entry');
+      var text = entry ? entry.querySelector('h3').textContent + '：' + entry.querySelector('p').textContent : location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          toast('说明已复制到剪贴板');
+        }).catch(function(){
+          toast('复制失败，请手动选择文字');
+        });
+      }else{
+        toast('当前环境不支持自动复制');
+      }
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faq = btn.closest('.faq');
+      var open = faq.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      var ind = btn.querySelector('.ind');
+      if(ind) ind.textContent = open ? '＋' : '＋';
+    });
+  });
+
+  // 订阅表单
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  var subEmail = document.getElementById('subEmail');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      subMsg.textContent = '请填写有效的邮箱地址。';
+      subEmail.focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功，简报将发送至 ' + v + '。';
+    subForm.reset();
+    toast('已提交订阅，请留意邮箱');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
